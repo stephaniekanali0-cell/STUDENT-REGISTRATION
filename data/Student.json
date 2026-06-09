@@ -1,0 +1,44 @@
+[
+    {
+        "Student ID":2020,
+        "Name":"Elena Gilbert",
+        "Email":"elenagilbert@gmail.com",
+        "Phone":"0712345678"
+    },
+
+
+    { 
+        "Student ID":6147,
+        "Name":"Damon Salvtore",
+        "Email":"damonsalvatore@gmail.com",
+        "Phone":"0720101984"
+    },
+
+
+    {
+        "Student ID":2025,
+        "Name":"Jeremy Gilbert",
+        "Email":"jeremygilbert@gmail.com",
+        "Phone":"0720260708"
+         
+
+    },
+
+
+    {
+        "Student ID":2022,
+        "Name":"Stephanie Kanali",
+        "Email":"stephaniekanali@gmail.com",
+        "Phone":"0707042007"
+    },
+
+
+    {
+        "Student ID":5022,
+        "Name":"Suraya Syombua",
+        "Email":"surayasyombua@gmail.com",
+        "Phone":"0711102023"
+    }
+
+
+]

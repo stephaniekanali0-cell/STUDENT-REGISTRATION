@@ -1,0 +1,43 @@
+[
+    {
+        "Course ID":101,
+        "Course Name":"Python Fundamentals",
+        "Trainer":"John Doe",
+        "Capacity":10
+    },
+
+
+    {
+        "Course ID":102,
+        "Course Name":"React 101",
+        "Trainer":"Jane Mdoe",
+        "Capcity":20
+    },
+
+
+    {
+        "Course ID":103,
+        "Course Name":"Javascript Fullcourse",
+        "Trainer":"Mr Joseph",
+        "Capacity":30
+    
+    },
+
+
+    {
+        "Course ID":104,
+        "Course Name":"Java",
+        "Trainer":"Mr Titus",
+        "Capacity":40
+    },
+
+
+    {
+        "Course ID":105,
+        "Course Name":"Database",
+        "Trainer":"Mr Peter",
+        "Capacity":50
+    }
+
+
+]
